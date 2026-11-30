@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj120226",
    "ready": false,
-   "publishedAt": "2026-11-30T20:12:58.228Z",
+   "publishedAt": "2026-11-30T20:59:44.582Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -583,7 +583,7 @@
       "rop": 107.597,
       "cls": 0,
       "fill": 0,
-      "type": null
+      "type": "cls"
      },
      {
       "id": "B11",
@@ -592,7 +592,7 @@
       "rop": 105.827,
       "cls": 0,
       "fill": 0,
-      "type": null
+      "type": "cls"
      },
      {
       "id": "B12",
@@ -702,5 +702,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-11-30T20:59:07.343Z"
+ "updatedAt": "2026-11-30T20:59:44.582Z"
 }
