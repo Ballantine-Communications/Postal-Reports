@@ -1,23 +1,23 @@
 {
  "papers": {
   "TCR": {
-   "id": "TCR:TCR2026-11-30",
+   "id": "TCR:TCR2026-12-02",
    "ready": true,
-   "publishedAt": "2026-11-25T20:57:10.066Z",
+   "publishedAt": "2026-11-30T20:13:04.991Z",
    "plan": {
     "meta": {
      "product": "Tri City Record",
-     "date": "11/30/26",
-     "plan": "TCR2026-11-30",
-     "file": "Thumbnails 11-30-26 TCR Monday.pdf",
-     "repDate": "2026-11-30"
+     "date": "12/2/26",
+     "plan": "TCR2026-12-02",
+     "file": "Thumbnails 12-02-26 TCR Wednesday.pdf",
+     "repDate": "2026-12-02"
     },
     "pages": [
      {
       "id": "A1",
       "label": "Cover-default",
-      "inches": 9,
-      "rop": 9,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -34,8 +34,8 @@
      {
       "id": "A3",
       "label": "Local-default",
-      "inches": 18.444,
-      "rop": 18.444,
+      "inches": 9.222,
+      "rop": 9.222,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -61,8 +61,8 @@
      {
       "id": "A6",
       "label": "default",
-      "inches": 18.771,
-      "rop": 18.771,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -70,8 +70,8 @@
      {
       "id": "A7",
       "label": "default",
-      "inches": 37.542,
-      "rop": 37.542,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -142,19 +142,19 @@
      {
       "id": "A15",
       "label": "default",
-      "inches": 50.296,
+      "inches": 73.075,
       "rop": 0,
-      "cls": 50.296,
-      "fill": 0,
-      "type": "cls"
+      "cls": 0,
+      "fill": 73.075,
+      "type": null
      },
      {
       "id": "A16",
       "label": "default",
-      "inches": 0,
+      "inches": 25.945,
       "rop": 0,
       "cls": 0,
-      "fill": 0,
+      "fill": 25.945,
       "type": null
      },
      {
@@ -169,8 +169,8 @@
      {
       "id": "A18",
       "label": "default",
-      "inches": 9.222,
-      "rop": 9.222,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -702,5 +702,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-11-30T20:12:58.228Z"
+ "updatedAt": "2026-11-30T20:13:04.991Z"
 }
