@@ -206,48 +206,48 @@
    }
   },
   "DH": {
-   "id": "DH:dh120726",
+   "id": "DH:dh120926",
    "ready": true,
-   "publishedAt": "2026-12-04T19:42:12.858Z",
+   "publishedAt": "2026-12-07T21:55:33.854Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
-     "date": "12/7/26",
-     "plan": "dh120726",
-     "file": "12-07-26 DH Monday Thumbnails (1).pdf",
-     "repDate": "2026-12-07"
+     "date": "12/9/26",
+     "plan": "dh120926",
+     "file": "12-09-26 DH Wednesday Pages.pdf",
+     "repDate": "2026-12-09"
     },
     "pages": [
      {
       "id": "A1",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
+      "label": "News",
+      "inches": 15,
+      "rop": 15,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A2",
-      "label": "A Section",
-      "inches": 55,
-      "rop": 55,
+      "label": "News",
+      "inches": 50.604,
+      "rop": 50.604,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A3",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
+      "label": "News",
+      "inches": 24,
+      "rop": 24,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A4",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -256,7 +256,7 @@
      },
      {
       "id": "A5",
-      "label": "A Section",
+      "label": "News",
       "inches": 60,
       "rop": 60,
       "cls": 0,
@@ -265,7 +265,7 @@
      },
      {
       "id": "A6",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -274,16 +274,16 @@
      },
      {
       "id": "A7",
-      "label": "A Section",
-      "inches": 15,
-      "rop": 15,
+      "label": "News",
+      "inches": 30,
+      "rop": 30,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A8",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -291,26 +291,8 @@
       "type": null
      },
      {
-      "id": "A9",
-      "label": "A Section",
-      "inches": 52.366,
-      "rop": 0,
-      "cls": 52.366,
-      "fill": 0,
-      "type": "cls"
-     },
-     {
-      "id": "A10",
-      "label": "A Section",
-      "inches": 32.998,
-      "rop": 0,
-      "cls": 32.998,
-      "fill": 0,
-      "type": "cls"
-     },
-     {
-      "id": "A11",
-      "label": "A Section",
+      "id": "B1",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -318,8 +300,62 @@
       "type": null
      },
      {
-      "id": "A12",
-      "label": "A Section",
+      "id": "B2",
+      "label": "Food",
+      "inches": 60,
+      "rop": 60,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B3",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B4",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B5",
+      "label": "Food",
+      "inches": 62.915,
+      "rop": 62.915,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B6",
+      "label": "Food",
+      "inches": 57.349,
+      "rop": 57.349,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B7",
+      "label": "Food",
+      "inches": 18.188,
+      "rop": 18.188,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B8",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -339,17 +375,16 @@
    }
   },
   "TJ": {
-   "id": "TJ:tj120226",
-   "ready": true,
-   "publishedAt": "2026-11-30T21:01:36.922Z",
+   "id": "TJ:tj120926",
+   "ready": false,
+   "publishedAt": "2026-12-07T21:55:33.854Z",
    "plan": {
     "meta": {
      "product": "The Journal",
-     "date": "12/2/26",
-     "plan": "tj120226",
-     "file": "12-02-26 TJ Wednesday Thumbnails.pdf",
-     "repDate": "2026-12-02",
-     "weightIn": 5.2
+     "date": "12/9/26",
+     "plan": "tj120926",
+     "file": "12-09-26 TJ Wednesday Thumbnails.pdf",
+     "repDate": "2026-12-09"
     },
     "pages": [
      {
@@ -373,8 +408,8 @@
      {
       "id": "A3",
       "label": "A Section",
-      "inches": 2.208,
-      "rop": 2.208,
+      "inches": 26.313,
+      "rop": 26.313,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -427,8 +462,8 @@
      {
       "id": "A9",
       "label": "A Section",
-      "inches": 60,
-      "rop": 60,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -445,10 +480,10 @@
      {
       "id": "A11",
       "label": "A Section",
-      "inches": 55,
-      "rop": 55,
+      "inches": 30,
+      "rop": 0,
       "cls": 0,
-      "fill": 0,
+      "fill": 30,
       "type": null
      },
      {
@@ -481,8 +516,8 @@
      {
       "id": "B3",
       "label": "B Section",
-      "inches": 24,
-      "rop": 24,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -508,8 +543,8 @@
      {
       "id": "B6",
       "label": "B Section",
-      "inches": 30,
-      "rop": 30,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -517,8 +552,8 @@
      {
       "id": "B7",
       "label": "B Section",
-      "inches": 48,
-      "rop": 48,
+      "inches": 56,
+      "rop": 56,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -544,39 +579,38 @@
      {
       "id": "B10",
       "label": "B Section",
-      "inches": 107.597,
-      "rop": 0,
-      "cls": 107.597,
+      "inches": 17.554,
+      "rop": 17.554,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B11",
       "label": "B Section",
-      "inches": 105.827,
-      "rop": 0,
-      "cls": 105.827,
+      "inches": 62.677,
+      "rop": 62.677,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B12",
       "label": "B Section",
-      "inches": 0,
-      "rop": 0,
+      "inches": 61.2,
+      "rop": 61.2,
       "cls": 0,
       "fill": 0,
       "type": null
      }
-    ],
-    "insertsDone": true
+    ]
    },
    "inserts": [
     {
      "name": "Save",
      "h": 6.75,
      "w": 10.25,
-     "pgs": 8
+     "pgs": 0
     },
     {
      "name": "Livingston Hearing",
@@ -588,7 +622,7 @@
      "name": "Safeway",
      "h": 20.25,
      "w": 8.25,
-     "pgs": 44
+     "pgs": 0
     },
     {
      "name": "Safeway",
@@ -624,7 +658,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 12
+     "pgs": 0
     },
     {
      "name": "IFA",
@@ -655,20 +689,6 @@
      "h": 8.5,
      "w": 11,
      "pgs": 0
-    },
-    {
-     "name": "Maria's Bookshop",
-     "h": 0,
-     "w": 0,
-     "pgs": 0,
-     "temp": true
-    },
-    {
-     "name": "KFC Quad Graphics",
-     "h": 0,
-     "w": 0,
-     "pgs": 2,
-     "temp": true
     }
    ],
    "settings": {
@@ -682,5 +702,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-07T21:55:24.654Z"
+ "updatedAt": "2026-12-07T21:55:33.854Z"
 }
