@@ -376,8 +376,8 @@
   },
   "TJ": {
    "id": "TJ:tj120926",
-   "ready": false,
-   "publishedAt": "2026-12-07T21:56:56.782Z",
+   "ready": true,
+   "publishedAt": "2026-12-07T21:57:15.520Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -604,7 +604,8 @@
       "fill": 0,
       "type": null
      }
-    ]
+    ],
+    "insertsDone": true
    },
    "inserts": [
     {
@@ -623,7 +624,7 @@
      "name": "Safeway",
      "h": 20.25,
      "w": 8.25,
-     "pgs": 0
+     "pgs": 4
     },
     {
      "name": "Safeway",
@@ -659,7 +660,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 0
+     "pgs": 12
     },
     {
      "name": "IFA",
@@ -690,6 +691,13 @@
      "h": 8.5,
      "w": 11,
      "pgs": 0
+    },
+    {
+     "name": "ET er HT [7 THICFRP COCCI Caper pepo [oa",
+     "h": 0,
+     "w": 0,
+     "pgs": 0,
+     "temp": true
     }
    ],
    "settings": {
@@ -703,5 +711,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-07T21:56:56.782Z"
+ "updatedAt": "2026-12-07T21:57:15.520Z"
 }
