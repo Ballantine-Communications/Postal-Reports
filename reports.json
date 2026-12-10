@@ -3,7 +3,7 @@
   "TCR": {
    "id": "TCR:TCR2026-12-11",
    "ready": true,
-   "publishedAt": "2026-12-10T18:30:16.546Z",
+   "publishedAt": "2026-12-10T18:30:36.890Z",
    "plan": {
     "meta": {
      "product": "Tri City Record",
@@ -143,7 +143,7 @@
       "id": "A15",
       "label": "default",
       "inches": 64.777,
-      "rop": 64.777,
+      "rop": 0,
       "cls": 64.777,
       "fill": 0,
       "type": "cls"
@@ -189,8 +189,8 @@
       "label": "default-Class",
       "inches": 75.75,
       "rop": 0,
-      "cls": 0,
-      "fill": 75.75,
+      "cls": 75.75,
+      "fill": 0,
       "type": "rop"
      }
     ]
@@ -819,5 +819,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-10T18:30:16.546Z"
+ "updatedAt": "2026-12-10T18:30:36.890Z"
 }
