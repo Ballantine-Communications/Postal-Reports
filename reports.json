@@ -3,7 +3,7 @@
   "TCR": {
    "id": "TCR:TCR2026-12-16",
    "ready": true,
-   "publishedAt": "2026-12-15T15:43:34.844Z",
+   "publishedAt": "2026-12-15T15:45:55.231Z",
    "plan": {
     "meta": {
      "product": "Tri City Record",
@@ -134,7 +134,7 @@
       "id": "A14",
       "label": "default-State Wire",
       "inches": 58.79,
-      "rop": 58.79,
+      "rop": 0,
       "cls": 58.79,
       "fill": 0,
       "type": "cls"
@@ -143,7 +143,7 @@
       "id": "A15",
       "label": "default",
       "inches": 74.635,
-      "rop": 21,
+      "rop": 0,
       "cls": 74.635,
       "fill": 0,
       "type": "cls"
@@ -152,8 +152,8 @@
       "id": "A16",
       "label": "default",
       "inches": 47.811,
-      "rop": 47.811,
-      "cls": 0,
+      "rop": 0,
+      "cls": 47.811,
       "fill": 0,
       "type": "cls"
      },
@@ -702,5 +702,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-15T15:43:34.844Z"
+ "updatedAt": "2026-12-15T15:45:55.231Z"
 }
