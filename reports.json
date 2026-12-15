@@ -208,7 +208,7 @@
   "DH": {
    "id": "DH:dh121626",
    "ready": true,
-   "publishedAt": "2026-12-15T15:46:37.929Z",
+   "publishedAt": "2026-12-15T15:46:48.376Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
@@ -340,7 +340,7 @@
       "label": "Food",
       "inches": 13.328,
       "rop": 13.328,
-      "cls": 0.001,
+      "cls": 13.328,
       "fill": 0,
       "type": "cls"
      },
@@ -349,7 +349,7 @@
       "label": "Food",
       "inches": 19.089,
       "rop": 19.089,
-      "cls": 0,
+      "cls": 19.089,
       "fill": 0,
       "type": "cls"
      },
@@ -702,5 +702,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-15T15:46:37.929Z"
+ "updatedAt": "2026-12-15T15:46:48.376Z"
 }
