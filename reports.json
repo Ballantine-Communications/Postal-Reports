@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj121626",
    "ready": true,
-   "publishedAt": "2026-12-15T15:50:40.517Z",
+   "publishedAt": "2026-12-15T15:50:57.411Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -650,12 +650,6 @@
      "pgs": 0
     },
     {
-     "name": "Four Corners Welding",
-     "h": 20.25,
-     "w": 8.25,
-     "pgs": 0
-    },
-    {
      "name": "Dollar General",
      "h": 11,
      "w": 7,
@@ -704,5 +698,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-15T15:50:40.517Z"
+ "updatedAt": "2026-12-15T15:50:57.411Z"
 }
