@@ -1,16 +1,16 @@
 {
  "papers": {
   "TCR": {
-   "id": "TCR:TCR2026-12-11",
+   "id": "TCR:TCR2026-12-16",
    "ready": true,
-   "publishedAt": "2026-12-10T18:31:00.326Z",
+   "publishedAt": "2026-12-15T15:42:50.246Z",
    "plan": {
     "meta": {
      "product": "Tri City Record",
-     "date": "12/11/26",
-     "plan": "TCR2026-12-11",
-     "file": "12-11-26 TCR Friday Pages.pdf",
-     "repDate": "2026-12-11"
+     "date": "12/16/26",
+     "plan": "TCR2026-12-16",
+     "file": "Thumbnails 12-16-26 TCR Wednesday.pdf",
+     "repDate": "2026-12-16"
     },
     "pages": [
      {
@@ -43,8 +43,8 @@
      {
       "id": "A4",
       "label": "default",
-      "inches": 37.542,
-      "rop": 37.542,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -52,17 +52,17 @@
      {
       "id": "A5",
       "label": "default",
-      "inches": 37.542,
-      "rop": 37.542,
+      "inches": 37.215,
+      "rop": 9.222,
       "cls": 0,
-      "fill": 0,
+      "fill": 27.993,
       "type": null
      },
      {
       "id": "A6",
       "label": "default",
-      "inches": 54,
-      "rop": 54,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -79,8 +79,8 @@
      {
       "id": "A8",
       "label": "default-Opinion",
-      "inches": 24.222,
-      "rop": 24.222,
+      "inches": 21,
+      "rop": 21,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -133,8 +133,8 @@
      {
       "id": "A14",
       "label": "default-State Wire",
-      "inches": 0,
-      "rop": 0,
+      "inches": 58.79,
+      "rop": 58.79,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -142,17 +142,17 @@
      {
       "id": "A15",
       "label": "default",
-      "inches": 64.777,
-      "rop": 0,
-      "cls": 64.777,
-      "fill": 0,
-      "type": "cls"
+      "inches": 74.635,
+      "rop": 21,
+      "cls": 0,
+      "fill": 53.635,
+      "type": null
      },
      {
       "id": "A16",
       "label": "default",
-      "inches": 0,
-      "rop": 0,
+      "inches": 47.811,
+      "rop": 47.811,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -187,11 +187,11 @@
      {
       "id": "A20",
       "label": "default-Class",
-      "inches": 75.75,
-      "rop": 75.75,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
-      "type": "rop"
+      "type": null
      }
     ]
    },
@@ -206,57 +206,48 @@
    }
   },
   "DH": {
-   "id": "DH:dh121426",
+   "id": "DH:dh121626",
    "ready": true,
-   "publishedAt": "2026-12-10T19:20:36.354Z",
+   "publishedAt": "2026-12-15T15:42:50.246Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
-     "date": "12/14/26",
-     "plan": "dh121426",
-     "file": "12-14-26 DH Monday Pages.pdf",
-     "repDate": "2026-12-14"
+     "date": "12/16/26",
+     "plan": "dh121626",
+     "file": "12-16-26 DH Wednesday Thumbnails.pdf",
+     "repDate": "2026-12-16"
     },
     "pages": [
      {
       "id": "A1",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
+      "label": "News",
+      "inches": 15,
+      "rop": 15,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A2",
-      "label": "A Section",
-      "inches": 60,
-      "rop": 60,
+      "label": "News",
+      "inches": 70.104,
+      "rop": 70.104,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A3",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
+      "label": "News",
+      "inches": 24,
+      "rop": 24,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A4",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
-      "cls": 0,
-      "fill": 0,
-      "type": null
-     },
-     {
-      "id": "A5",
-      "label": "A Section",
+      "label": "News",
       "inches": 60,
       "rop": 60,
       "cls": 0,
@@ -264,8 +255,17 @@
       "type": null
      },
      {
+      "id": "A5",
+      "label": "News",
+      "inches": 70,
+      "rop": 30,
+      "cls": 0,
+      "fill": 40,
+      "type": null
+     },
+     {
       "id": "A6",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -274,16 +274,16 @@
      },
      {
       "id": "A7",
-      "label": "A Section",
-      "inches": 40,
-      "rop": 40,
+      "label": "News",
+      "inches": 60,
+      "rop": 60,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A8",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -291,26 +291,8 @@
       "type": null
      },
      {
-      "id": "A9",
-      "label": "A Section",
-      "inches": 21.677,
-      "rop": 0,
-      "cls": 21.677,
-      "fill": 0,
-      "type": "cls"
-     },
-     {
-      "id": "A10",
-      "label": "A Section",
-      "inches": 9.583,
-      "rop": 0,
-      "cls": 9.583,
-      "fill": 0,
-      "type": "cls"
-     },
-     {
-      "id": "A11",
-      "label": "A Section",
+      "id": "B1",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -318,8 +300,62 @@
       "type": null
      },
      {
-      "id": "A12",
-      "label": "A Section",
+      "id": "B2",
+      "label": "Food",
+      "inches": 60,
+      "rop": 60,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B3",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B4",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B5",
+      "label": "Food",
+      "inches": 38.859,
+      "rop": 38.859,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B6",
+      "label": "Food",
+      "inches": 13.328,
+      "rop": 13.328,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B7",
+      "label": "Food",
+      "inches": 19.089,
+      "rop": 19.089,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B8",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -339,17 +375,16 @@
    }
   },
   "TJ": {
-   "id": "TJ:tj120926",
-   "ready": true,
-   "publishedAt": "2026-12-07T21:58:28.871Z",
+   "id": "TJ:tj121626",
+   "ready": false,
+   "publishedAt": "2026-12-15T15:42:50.246Z",
    "plan": {
     "meta": {
      "product": "The Journal",
-     "date": "12/9/26",
-     "plan": "tj120926",
-     "file": "12-09-26 TJ Wednesday Thumbnails.pdf",
-     "repDate": "2026-12-09",
-     "weightIn": 4.8
+     "date": "12/16/26",
+     "plan": "tj121626",
+     "file": "12-16-26 TJ Wednesday Thumbnails.pdf",
+     "repDate": "2026-12-16"
     },
     "pages": [
      {
@@ -373,11 +408,11 @@
      {
       "id": "A3",
       "label": "A Section",
-      "inches": 26.313,
-      "rop": 0,
-      "cls": 26.313,
+      "inches": 18.583,
+      "rop": 18.583,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "A4",
@@ -391,8 +426,8 @@
      {
       "id": "A5",
       "label": "A Section",
-      "inches": 0,
-      "rop": 0,
+      "inches": 30,
+      "rop": 30,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -400,8 +435,8 @@
      {
       "id": "A6",
       "label": "A Section",
-      "inches": 30,
-      "rop": 30,
+      "inches": 60,
+      "rop": 60,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -409,8 +444,8 @@
      {
       "id": "A7",
       "label": "A Section",
-      "inches": 30,
-      "rop": 30,
+      "inches": 78,
+      "rop": 78,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -418,8 +453,8 @@
      {
       "id": "A8",
       "label": "A Section",
-      "inches": 60,
-      "rop": 60,
+      "inches": 75,
+      "rop": 75,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -445,8 +480,8 @@
      {
       "id": "A11",
       "label": "A Section",
-      "inches": 30,
-      "rop": 0,
+      "inches": 60,
+      "rop": 30,
       "cls": 0,
       "fill": 30,
       "type": null
@@ -481,8 +516,8 @@
      {
       "id": "B3",
       "label": "B Section",
-      "inches": 0,
-      "rop": 0,
+      "inches": 24,
+      "rop": 24,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -508,8 +543,8 @@
      {
       "id": "B6",
       "label": "B Section",
-      "inches": 0,
-      "rop": 0,
+      "inches": 60,
+      "rop": 60,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -544,32 +579,31 @@
      {
       "id": "B10",
       "label": "B Section",
-      "inches": 17.554,
-      "rop": 0,
-      "cls": 17.554,
+      "inches": 13.245,
+      "rop": 13.245,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B11",
       "label": "B Section",
-      "inches": 62.677,
-      "rop": 0,
-      "cls": 62.677,
+      "inches": 62.77,
+      "rop": 62.77,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B12",
       "label": "B Section",
-      "inches": 61.2,
-      "rop": 0,
-      "cls": 61.2,
+      "inches": 73.01,
+      "rop": 73.01,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      }
-    ],
-    "insertsDone": true
+    ]
    },
    "inserts": [
     {
@@ -588,7 +622,7 @@
      "name": "Safeway",
      "h": 20.25,
      "w": 8.25,
-     "pgs": 4
+     "pgs": 0
     },
     {
      "name": "Safeway",
@@ -624,7 +658,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 12
+     "pgs": 0
     },
     {
      "name": "IFA",
@@ -655,13 +689,6 @@
      "h": 8.5,
      "w": 11,
      "pgs": 0
-    },
-    {
-     "name": "ET er HT [7 THICFRP COCCI Caper pepo [oa",
-     "h": 0,
-     "w": 0,
-     "pgs": 0,
-     "temp": true
     }
    ],
    "settings": {
@@ -675,5 +702,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-10T19:20:36.354Z"
+ "updatedAt": "2026-12-15T15:42:50.246Z"
 }
