@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj121626",
    "ready": true,
-   "publishedAt": "2026-12-15T15:50:29.050Z",
+   "publishedAt": "2026-12-15T15:50:40.517Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -680,12 +680,6 @@
      "pgs": 0
     },
     {
-     "name": "Best of Cortez",
-     "h": 11,
-     "w": 11,
-     "pgs": 0
-    },
-    {
      "name": "REGuide",
      "h": 8.5,
      "w": 11,
@@ -710,5 +704,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-15T15:50:29.050Z"
+ "updatedAt": "2026-12-15T15:50:40.517Z"
 }
