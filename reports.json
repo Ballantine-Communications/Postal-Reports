@@ -376,8 +376,8 @@
   },
   "TJ": {
    "id": "TJ:tj121626",
-   "ready": false,
-   "publishedAt": "2026-12-15T15:42:50.246Z",
+   "ready": true,
+   "publishedAt": "2026-12-15T15:50:09.231Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -603,7 +603,8 @@
       "fill": 0,
       "type": null
      }
-    ]
+    ],
+    "insertsDone": true
    },
    "inserts": [
     {
@@ -622,7 +623,7 @@
      "name": "Safeway",
      "h": 20.25,
      "w": 8.25,
-     "pgs": 0
+     "pgs": 4
     },
     {
      "name": "Safeway",
@@ -658,7 +659,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 0
+     "pgs": 8
     },
     {
      "name": "IFA",
@@ -689,6 +690,27 @@
      "h": 8.5,
      "w": 11,
      "pgs": 0
+    },
+    {
+     "name": "~~ CorezJoumal Inserts (Wednesdays)",
+     "h": 0,
+     "w": 0,
+     "pgs": 0,
+     "temp": true
+    },
+    {
+     "name": "Healthy Living",
+     "h": 0,
+     "w": 0,
+     "pgs": 24,
+     "temp": true
+    },
+    {
+     "name": "Wednecsdav",
+     "h": 0,
+     "w": 0,
+     "pgs": 0,
+     "temp": true
     }
    ],
    "settings": {
@@ -702,5 +724,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-15T15:47:00.472Z"
+ "updatedAt": "2026-12-15T15:50:09.231Z"
 }
