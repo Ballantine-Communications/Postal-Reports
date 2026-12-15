@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj121626",
    "ready": true,
-   "publishedAt": "2026-12-15T15:50:20.958Z",
+   "publishedAt": "2026-12-15T15:50:29.050Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -693,8 +693,8 @@
     },
     {
      "name": "Healthy Living",
-     "h": 0,
-     "w": 0,
+     "h": 11,
+     "w": 11,
      "pgs": 24,
      "temp": true
     }
@@ -710,5 +710,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-15T15:50:20.958Z"
+ "updatedAt": "2026-12-15T15:50:29.050Z"
 }
