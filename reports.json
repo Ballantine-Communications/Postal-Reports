@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj121626",
    "ready": true,
-   "publishedAt": "2026-12-15T15:50:09.231Z",
+   "publishedAt": "2026-12-15T15:50:20.958Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -692,24 +692,10 @@
      "pgs": 0
     },
     {
-     "name": "~~ CorezJoumal Inserts (Wednesdays)",
-     "h": 0,
-     "w": 0,
-     "pgs": 0,
-     "temp": true
-    },
-    {
      "name": "Healthy Living",
      "h": 0,
      "w": 0,
      "pgs": 24,
-     "temp": true
-    },
-    {
-     "name": "Wednecsdav",
-     "h": 0,
-     "w": 0,
-     "pgs": 0,
      "temp": true
     }
    ],
@@ -724,5 +710,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-15T15:50:09.231Z"
+ "updatedAt": "2026-12-15T15:50:20.958Z"
 }
