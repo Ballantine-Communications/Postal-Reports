@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj122326",
    "ready": true,
-   "publishedAt": "2026-12-21T21:08:32.465Z",
+   "publishedAt": "2026-12-21T21:08:42.925Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -678,20 +678,6 @@
      "h": 8.5,
      "w": 11,
      "pgs": 0
-    },
-    {
-     "name": "CL dnee Jodi nan inoovis (vyodnoouayo)",
-     "h": 0,
-     "w": 0,
-     "pgs": 0,
-     "temp": true
-    },
-    {
-     "name": "Funday Sunnies WePrint",
-     "h": 0,
-     "w": 0,
-     "pgs": 0,
-     "temp": true
     }
    ],
    "settings": {
@@ -705,5 +691,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-21T21:08:32.465Z"
+ "updatedAt": "2026-12-21T21:08:42.925Z"
 }
