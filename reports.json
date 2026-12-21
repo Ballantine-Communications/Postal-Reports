@@ -376,8 +376,8 @@
   },
   "TJ": {
    "id": "TJ:tj122326",
-   "ready": false,
-   "publishedAt": "2026-12-21T21:07:58.598Z",
+   "ready": true,
+   "publishedAt": "2026-12-21T21:08:32.465Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -603,14 +603,15 @@
       "fill": 0,
       "type": null
      }
-    ]
+    ],
+    "insertsDone": true
    },
    "inserts": [
     {
      "name": "Save",
      "h": 6.75,
      "w": 10.25,
-     "pgs": 0
+     "pgs": 6
     },
     {
      "name": "Livingston Hearing",
@@ -652,7 +653,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 0
+     "pgs": 8
     },
     {
      "name": "IFA",
@@ -677,6 +678,20 @@
      "h": 8.5,
      "w": 11,
      "pgs": 0
+    },
+    {
+     "name": "CL dnee Jodi nan inoovis (vyodnoouayo)",
+     "h": 0,
+     "w": 0,
+     "pgs": 0,
+     "temp": true
+    },
+    {
+     "name": "Funday Sunnies WePrint",
+     "h": 0,
+     "w": 0,
+     "pgs": 0,
+     "temp": true
     }
    ],
    "settings": {
@@ -690,5 +705,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-21T21:07:58.598Z"
+ "updatedAt": "2026-12-21T21:08:32.465Z"
 }
