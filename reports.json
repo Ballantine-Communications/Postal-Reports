@@ -206,21 +206,30 @@
    }
   },
   "DH": {
-   "id": "DH:dh122126",
+   "id": "DH:dh122326",
    "ready": true,
-   "publishedAt": "2026-12-18T15:43:51.010Z",
+   "publishedAt": "2026-12-21T21:00:50.020Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
-     "date": "12/21/26",
-     "plan": "dh122126",
-     "file": "12-21-26 DH Monday Thumbnails.pdf",
-     "repDate": "2026-12-21"
+     "date": "12/23/26",
+     "plan": "dh122326",
+     "file": "12-23-26 DH Wednesday Pages.pdf",
+     "repDate": "2026-12-23"
     },
     "pages": [
      {
       "id": "A1",
-      "label": "A Section",
+      "label": "News",
+      "inches": 15,
+      "rop": 15,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "A2",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -228,8 +237,17 @@
       "type": null
      },
      {
-      "id": "A2",
-      "label": "A Section",
+      "id": "A3",
+      "label": "News",
+      "inches": 24,
+      "rop": 24,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "A4",
+      "label": "News",
       "inches": 60,
       "rop": 60,
       "cls": 0,
@@ -237,35 +255,17 @@
       "type": null
      },
      {
-      "id": "A3",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
-      "cls": 0,
-      "fill": 0,
-      "type": null
-     },
-     {
-      "id": "A4",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
-      "cls": 0,
-      "fill": 0,
-      "type": null
-     },
-     {
       "id": "A5",
-      "label": "A Section",
-      "inches": 45,
-      "rop": 45,
+      "label": "News",
+      "inches": 60,
+      "rop": 60,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A6",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -274,16 +274,16 @@
      },
      {
       "id": "A7",
-      "label": "A Section",
-      "inches": 30,
-      "rop": 30,
+      "label": "News",
+      "inches": 60,
+      "rop": 60,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A8",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -291,26 +291,8 @@
       "type": null
      },
      {
-      "id": "A9",
-      "label": "A Section",
-      "inches": 26.965,
-      "rop": 0,
-      "cls": 26.965,
-      "fill": 0,
-      "type": "cls"
-     },
-     {
-      "id": "A10",
-      "label": "A Section",
-      "inches": 6.893,
-      "rop": 0,
-      "cls": 6.893,
-      "fill": 0,
-      "type": null
-     },
-     {
-      "id": "A11",
-      "label": "A Section",
+      "id": "B1",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -318,8 +300,62 @@
       "type": null
      },
      {
-      "id": "A12",
-      "label": "A Section",
+      "id": "B2",
+      "label": "Food",
+      "inches": 45,
+      "rop": 45,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B3",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B4",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B5",
+      "label": "Food",
+      "inches": 38.822,
+      "rop": 38.822,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B6",
+      "label": "Food",
+      "inches": 18.161,
+      "rop": 18.161,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B7",
+      "label": "Food",
+      "inches": 23.708,
+      "rop": 23.708,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B8",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -663,5 +699,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-18T15:43:51.010Z"
+ "updatedAt": "2026-12-21T21:00:50.020Z"
 }
