@@ -375,17 +375,16 @@
    }
   },
   "TJ": {
-   "id": "TJ:tj121626",
-   "ready": true,
-   "publishedAt": "2026-12-15T15:52:57.539Z",
+   "id": "TJ:tj122326",
+   "ready": false,
+   "publishedAt": "2026-12-21T21:03:48.363Z",
    "plan": {
     "meta": {
      "product": "The Journal",
-     "date": "12/16/26",
-     "plan": "tj121626",
-     "file": "12-16-26 TJ Wednesday Thumbnails.pdf",
-     "repDate": "2026-12-16",
-     "weightIn": 5.2
+     "date": "12/23/26",
+     "plan": "tj122326",
+     "file": "12-23-26 TJ Wednesday Thumbnails.pdf",
+     "repDate": "2026-12-23"
     },
     "pages": [
      {
@@ -409,11 +408,11 @@
      {
       "id": "A3",
       "label": "A Section",
-      "inches": 18.583,
-      "rop": 0,
-      "cls": 18.583,
+      "inches": 9.978,
+      "rop": 9.978,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "A4",
@@ -427,14 +426,23 @@
      {
       "id": "A5",
       "label": "A Section",
-      "inches": 30,
-      "rop": 30,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A6",
+      "label": "A Section",
+      "inches": 25,
+      "rop": 25,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "A7",
       "label": "A Section",
       "inches": 60,
       "rop": 60,
@@ -443,19 +451,10 @@
       "type": null
      },
      {
-      "id": "A7",
-      "label": "A Section",
-      "inches": 78,
-      "rop": 78,
-      "cls": 0,
-      "fill": 0,
-      "type": null
-     },
-     {
       "id": "A8",
       "label": "A Section",
-      "inches": 75,
-      "rop": 75,
+      "inches": 68,
+      "rop": 68,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -517,8 +516,8 @@
      {
       "id": "B3",
       "label": "B Section",
-      "inches": 24,
-      "rop": 24,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -580,32 +579,31 @@
      {
       "id": "B10",
       "label": "B Section",
-      "inches": 13.245,
-      "rop": 0,
-      "cls": 13.245,
+      "inches": 13.068,
+      "rop": 13.068,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B11",
       "label": "B Section",
-      "inches": 62.77,
-      "rop": 0,
-      "cls": 62.77,
+      "inches": 62.88,
+      "rop": 62.88,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B12",
       "label": "B Section",
-      "inches": 73.01,
-      "rop": 0,
-      "cls": 73.01,
+      "inches": 54.091,
+      "rop": 54.091,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      }
-    ],
-    "insertsDone": true
+    ]
    },
    "inserts": [
     {
@@ -624,7 +622,7 @@
      "name": "Safeway",
      "h": 20.25,
      "w": 8.25,
-     "pgs": 4
+     "pgs": 0
     },
     {
      "name": "Safeway",
@@ -654,7 +652,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 8
+     "pgs": 0
     },
     {
      "name": "IFA",
@@ -679,13 +677,6 @@
      "h": 8.5,
      "w": 11,
      "pgs": 0
-    },
-    {
-     "name": "Healthy Living",
-     "h": 11,
-     "w": 11,
-     "pgs": 24,
-     "temp": true
     }
    ],
    "settings": {
@@ -699,5 +690,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-21T21:02:22.315Z"
+ "updatedAt": "2026-12-21T21:03:48.363Z"
 }
