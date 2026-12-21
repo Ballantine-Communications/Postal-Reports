@@ -377,14 +377,15 @@
   "TJ": {
    "id": "TJ:tj122326",
    "ready": true,
-   "publishedAt": "2026-12-21T21:08:42.925Z",
+   "publishedAt": "2026-12-21T21:09:06.468Z",
    "plan": {
     "meta": {
      "product": "The Journal",
      "date": "12/23/26",
      "plan": "tj122326",
      "file": "12-23-26 TJ Wednesday Thumbnails.pdf",
-     "repDate": "2026-12-23"
+     "repDate": "2026-12-23",
+     "weightIn": 4.8
     },
     "pages": [
      {
@@ -691,5 +692,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-21T21:08:42.925Z"
+ "updatedAt": "2026-12-21T21:09:06.468Z"
 }
