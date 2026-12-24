@@ -1,16 +1,16 @@
 {
  "papers": {
   "TCR": {
-   "id": "TCR:TCR2026-12-23",
+   "id": "TCR:TCR2026-12-25",
    "ready": true,
-   "publishedAt": "2026-12-21T21:42:11.254Z",
+   "publishedAt": "2026-12-24T15:29:43.901Z",
    "plan": {
     "meta": {
      "product": "Tri City Record",
-     "date": "12/23/26",
-     "plan": "TCR2026-12-23",
-     "file": "Thumbnails 12-23-26 TCR Wednesday.pdf",
-     "repDate": "2026-12-23"
+     "date": "12/25/26",
+     "plan": "TCR2026-12-25",
+     "file": "Thumbnails 12-25-26 TCR Friday.pdf",
+     "repDate": "2026-12-25"
     },
     "pages": [
      {
@@ -34,8 +34,8 @@
      {
       "id": "A3",
       "label": "Local-default",
-      "inches": 0,
-      "rop": 0,
+      "inches": 18.444,
+      "rop": 18.444,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -61,8 +61,8 @@
      {
       "id": "A6",
       "label": "default",
-      "inches": 37.542,
-      "rop": 37.542,
+      "inches": 18.771,
+      "rop": 18.771,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -70,8 +70,8 @@
      {
       "id": "A7",
       "label": "default",
-      "inches": 26.771,
-      "rop": 26.771,
+      "inches": 37.542,
+      "rop": 37.542,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -142,11 +142,11 @@
      {
       "id": "A15",
       "label": "default",
-      "inches": 59.107,
+      "inches": 63.678,
       "rop": 0,
-      "cls": 59.107,
-      "fill": 0,
-      "type": "cls"
+      "cls": 0,
+      "fill": 63.678,
+      "type": null
      },
      {
       "id": "A16",
@@ -187,9 +187,9 @@
      {
       "id": "A20",
       "label": "default-Class",
-      "inches": 0,
+      "inches": 75.75,
       "rop": 0,
-      "cls": 0,
+      "cls": 75.75,
       "fill": 0,
       "type": null
      }
@@ -692,5 +692,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-21T21:42:11.254Z"
+ "updatedAt": "2026-12-24T15:29:43.901Z"
 }
