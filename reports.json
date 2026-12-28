@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj123026",
    "ready": true,
-   "publishedAt": "2026-12-28T22:34:37.117Z",
+   "publishedAt": "2026-12-28T22:34:50.903Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -581,7 +581,7 @@
       "id": "B10",
       "label": "B Section",
       "inches": 10.929,
-      "rop": 10.929,
+      "rop": 0,
       "cls": 10.929,
       "fill": 0,
       "type": null
@@ -590,8 +590,8 @@
       "id": "B11",
       "label": "B Section",
       "inches": 67.442,
-      "rop": 67.442,
-      "cls": 0,
+      "rop": 0,
+      "cls": 67.442,
       "fill": 0,
       "type": null
      },
@@ -600,7 +600,7 @@
       "label": "B Section",
       "inches": 103.394,
       "rop": 103.394,
-      "cls": 0,
+      "cls": 103.394,
       "fill": 0,
       "type": null
      }
@@ -692,5 +692,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-28T22:34:37.117Z"
+ "updatedAt": "2026-12-28T22:34:50.903Z"
 }
