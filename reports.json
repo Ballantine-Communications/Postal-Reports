@@ -208,7 +208,7 @@
   "DH": {
    "id": "DH:dh123026",
    "ready": true,
-   "publishedAt": "2026-12-28T22:29:57.089Z",
+   "publishedAt": "2026-12-28T22:30:12.562Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
@@ -340,7 +340,7 @@
       "label": "Food",
       "inches": 6,
       "rop": 6,
-      "cls": 0,
+      "cls": 6,
       "fill": 0,
       "type": "cls"
      },
@@ -690,5 +690,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-28T22:29:57.089Z"
+ "updatedAt": "2026-12-28T22:30:12.562Z"
 }
