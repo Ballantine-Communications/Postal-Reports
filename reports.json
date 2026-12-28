@@ -375,17 +375,16 @@
    }
   },
   "TJ": {
-   "id": "TJ:tj122326",
-   "ready": true,
-   "publishedAt": "2026-12-21T21:09:06.468Z",
+   "id": "TJ:tj123026",
+   "ready": false,
+   "publishedAt": "2026-12-28T21:13:14.002Z",
    "plan": {
     "meta": {
      "product": "The Journal",
-     "date": "12/23/26",
-     "plan": "tj122326",
-     "file": "12-23-26 TJ Wednesday Thumbnails.pdf",
-     "repDate": "2026-12-23",
-     "weightIn": 4.8
+     "date": "12/30/26",
+     "plan": "tj123026",
+     "file": "12-30-26 TJ Wednesday Thumbnails.pdf",
+     "repDate": "2026-12-30"
     },
     "pages": [
      {
@@ -409,8 +408,8 @@
      {
       "id": "A3",
       "label": "A Section",
-      "inches": 9.978,
-      "rop": 9.978,
+      "inches": 48.508,
+      "rop": 48.508,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -436,8 +435,8 @@
      {
       "id": "A6",
       "label": "A Section",
-      "inches": 25,
-      "rop": 25,
+      "inches": 30,
+      "rop": 30,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -445,8 +444,8 @@
      {
       "id": "A7",
       "label": "A Section",
-      "inches": 60,
-      "rop": 60,
+      "inches": 40,
+      "rop": 40,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -454,8 +453,8 @@
      {
       "id": "A8",
       "label": "A Section",
-      "inches": 68,
-      "rop": 68,
+      "inches": 60,
+      "rop": 60,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -517,8 +516,8 @@
      {
       "id": "B3",
       "label": "B Section",
-      "inches": 0,
-      "rop": 0,
+      "inches": 24,
+      "rop": 24,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -537,27 +536,27 @@
       "label": "B Section",
       "inches": 0,
       "rop": 0,
-      "cls": 36,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B6",
       "label": "B Section",
       "inches": 60,
-      "rop": 0,
-      "cls": 60,
+      "rop": 60,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B7",
       "label": "B Section",
       "inches": 56,
-      "rop": 0,
-      "cls": 56,
+      "rop": 56,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B8",
@@ -580,8 +579,8 @@
      {
       "id": "B10",
       "label": "B Section",
-      "inches": 13.068,
-      "rop": 13.068,
+      "inches": 10.929,
+      "rop": 10.929,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -589,8 +588,8 @@
      {
       "id": "B11",
       "label": "B Section",
-      "inches": 62.88,
-      "rop": 62.88,
+      "inches": 67.442,
+      "rop": 67.442,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -598,21 +597,20 @@
      {
       "id": "B12",
       "label": "B Section",
-      "inches": 54.091,
-      "rop": 54.091,
+      "inches": 103.394,
+      "rop": 103.394,
       "cls": 0,
       "fill": 0,
       "type": null
      }
-    ],
-    "insertsDone": true
+    ]
    },
    "inserts": [
     {
      "name": "Save",
      "h": 6.75,
      "w": 10.25,
-     "pgs": 6
+     "pgs": 0
     },
     {
      "name": "Livingston Hearing",
@@ -654,7 +652,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 8
+     "pgs": 0
     },
     {
      "name": "IFA",
@@ -692,5 +690,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-28T21:13:06.361Z"
+ "updatedAt": "2026-12-28T21:13:14.002Z"
 }
