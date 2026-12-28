@@ -377,7 +377,7 @@
   "TJ": {
    "id": "TJ:tj123026",
    "ready": true,
-   "publishedAt": "2026-12-28T22:34:21.893Z",
+   "publishedAt": "2026-12-28T22:34:30.248Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -410,7 +410,7 @@
       "id": "A3",
       "label": "A Section",
       "inches": 48.508,
-      "rop": 48.508,
+      "rop": 0,
       "cls": 48.508,
       "fill": 0,
       "type": null
@@ -692,5 +692,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-28T22:34:21.893Z"
+ "updatedAt": "2026-12-28T22:34:30.248Z"
 }
