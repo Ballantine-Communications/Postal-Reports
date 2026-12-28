@@ -1,16 +1,16 @@
 {
  "papers": {
   "TCR": {
-   "id": "TCR:TCR2026-12-25",
+   "id": "TCR:TCR2026-12-30",
    "ready": true,
-   "publishedAt": "2026-12-24T15:30:45.672Z",
+   "publishedAt": "2026-12-28T21:12:59.359Z",
    "plan": {
     "meta": {
      "product": "Tri City Record",
-     "date": "12/25/26",
-     "plan": "TCR2026-12-25",
-     "file": "Thumbnails 12-25-26 TCR Friday.pdf",
-     "repDate": "2026-12-25"
+     "date": "12/30/26",
+     "plan": "TCR2026-12-30",
+     "file": "12-30-26 TCR Wednesday Pages.pdf",
+     "repDate": "2026-12-30"
     },
     "pages": [
      {
@@ -25,8 +25,8 @@
      {
       "id": "A2",
       "label": "default",
-      "inches": 37.542,
-      "rop": 37.542,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -34,8 +34,8 @@
      {
       "id": "A3",
       "label": "Local-default",
-      "inches": 18.444,
-      "rop": 18.444,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -52,15 +52,6 @@
      {
       "id": "A5",
       "label": "default",
-      "inches": 37.542,
-      "rop": 0,
-      "cls": 0,
-      "fill": 37.542,
-      "type": null
-     },
-     {
-      "id": "A6",
-      "label": "default",
       "inches": 18.771,
       "rop": 18.771,
       "cls": 0,
@@ -68,10 +59,19 @@
       "type": null
      },
      {
+      "id": "A6",
+      "label": "default",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
       "id": "A7",
       "label": "default",
-      "inches": 37.542,
-      "rop": 37.542,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -142,17 +142,17 @@
      {
       "id": "A15",
       "label": "default",
-      "inches": 63.678,
-      "rop": 0,
-      "cls": 63.678,
+      "inches": 67.488,
+      "rop": 67.488,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "A16",
       "label": "default",
-      "inches": 0,
-      "rop": 0,
+      "inches": 7.209,
+      "rop": 7.209,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -187,11 +187,11 @@
      {
       "id": "A20",
       "label": "default-Class",
-      "inches": 75.75,
-      "rop": 75.75,
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
-      "type": "rop"
+      "type": null
      }
     ]
    },
@@ -656,5 +656,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-24T19:00:19.694Z"
+ "updatedAt": "2026-12-28T21:12:59.359Z"
 }
