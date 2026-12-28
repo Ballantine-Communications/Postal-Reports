@@ -206,39 +206,30 @@
    }
   },
   "DH": {
-   "id": "DH:dh122826",
+   "id": "DH:dh123026",
    "ready": true,
-   "publishedAt": "2026-12-24T19:00:19.694Z",
+   "publishedAt": "2026-12-28T21:13:06.361Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
-     "date": "12/28/26",
-     "plan": "dh122826",
-     "file": "12-28-26 DH Monday Thumbnails.pdf",
-     "repDate": "2026-12-28"
+     "date": "12/30/26",
+     "plan": "dh123026",
+     "file": "12-30-26 DH Wednesday Thumbnails.pdf",
+     "repDate": "2026-12-30"
     },
     "pages": [
      {
       "id": "A1",
-      "label": "A Section",
-      "inches": 0,
-      "rop": 0,
+      "label": "News",
+      "inches": 15,
+      "rop": 15,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A2",
-      "label": "A Section",
-      "inches": 2.344,
-      "rop": 2.344,
-      "cls": 0,
-      "fill": 0,
-      "type": null
-     },
-     {
-      "id": "A3",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -246,8 +237,17 @@
       "type": null
      },
      {
+      "id": "A3",
+      "label": "News",
+      "inches": 24,
+      "rop": 24,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
       "id": "A4",
-      "label": "A Section",
+      "label": "News",
       "inches": 60,
       "rop": 60,
       "cls": 0,
@@ -256,7 +256,7 @@
      },
      {
       "id": "A5",
-      "label": "A Section",
+      "label": "News",
       "inches": 60,
       "rop": 60,
       "cls": 0,
@@ -265,7 +265,7 @@
      },
      {
       "id": "A6",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -274,16 +274,16 @@
      },
      {
       "id": "A7",
-      "label": "A Section",
-      "inches": 30,
-      "rop": 30,
+      "label": "News",
+      "inches": 15,
+      "rop": 15,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A8",
-      "label": "A Section",
+      "label": "News",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -291,26 +291,8 @@
       "type": null
      },
      {
-      "id": "A9",
-      "label": "A Section",
-      "inches": 38.386,
-      "rop": 0,
-      "cls": 38.386,
-      "fill": 0,
-      "type": "cls"
-     },
-     {
-      "id": "A10",
-      "label": "A Section",
-      "inches": 22.216,
-      "rop": 0,
-      "cls": 22.216,
-      "fill": 0,
-      "type": "cls"
-     },
-     {
-      "id": "A11",
-      "label": "A Section",
+      "id": "B1",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -318,8 +300,62 @@
       "type": null
      },
      {
-      "id": "A12",
-      "label": "A Section",
+      "id": "B2",
+      "label": "Food",
+      "inches": 60,
+      "rop": 60,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B3",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B4",
+      "label": "Food",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B5",
+      "label": "Food",
+      "inches": 78.219,
+      "rop": 78.219,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B6",
+      "label": "Food",
+      "inches": 6,
+      "rop": 6,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B7",
+      "label": "Food",
+      "inches": 24.963,
+      "rop": 24.963,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "B8",
+      "label": "Food",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -656,5 +692,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-28T21:12:59.359Z"
+ "updatedAt": "2026-12-28T21:13:06.361Z"
 }
