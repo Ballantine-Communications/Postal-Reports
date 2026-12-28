@@ -376,8 +376,8 @@
   },
   "TJ": {
    "id": "TJ:tj123026",
-   "ready": false,
-   "publishedAt": "2026-12-28T22:33:02.975Z",
+   "ready": true,
+   "publishedAt": "2026-12-28T22:33:17.103Z",
    "plan": {
     "meta": {
      "product": "The Journal",
@@ -604,7 +604,8 @@
       "fill": 0,
       "type": null
      }
-    ]
+    ],
+    "insertsDone": true
    },
    "inserts": [
     {
@@ -623,7 +624,7 @@
      "name": "Safeway",
      "h": 20.25,
      "w": 8.25,
-     "pgs": 0
+     "pgs": 4
     },
     {
      "name": "Safeway",
@@ -653,7 +654,7 @@
      "name": "Dollar General",
      "h": 11,
      "w": 7,
-     "pgs": 0
+     "pgs": 4
     },
     {
      "name": "IFA",
@@ -671,7 +672,7 @@
      "name": "Slavens",
      "h": 11,
      "w": 11,
-     "pgs": 0
+     "pgs": 8
     },
     {
      "name": "REGuide",
@@ -691,5 +692,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-28T22:33:02.975Z"
+ "updatedAt": "2026-12-28T22:33:17.103Z"
 }
