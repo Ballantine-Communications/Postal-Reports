@@ -208,7 +208,7 @@
   "DH": {
    "id": "DH:dh010127",
    "ready": true,
-   "publishedAt": "2026-12-31T19:13:17.458Z",
+   "publishedAt": "2026-12-31T19:13:39.002Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
@@ -252,7 +252,7 @@
       "rop": 55.428,
       "cls": 0,
       "fill": 0,
-      "type": null
+      "type": "cls"
      },
      {
       "id": "A5",
@@ -800,5 +800,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-31T19:13:17.458Z"
+ "updatedAt": "2026-12-31T19:13:39.002Z"
 }
