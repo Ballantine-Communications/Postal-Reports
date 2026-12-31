@@ -206,30 +206,30 @@
    }
   },
   "DH": {
-   "id": "DH:dh123026",
+   "id": "DH:dh010127",
    "ready": true,
-   "publishedAt": "2026-12-28T22:30:22.837Z",
+   "publishedAt": "2026-12-31T19:13:17.458Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
-     "date": "12/30/26",
-     "plan": "dh123026",
-     "file": "12-30-26 DH Wednesday Thumbnails.pdf",
-     "repDate": "2026-12-30"
+     "date": "1/1/27",
+     "plan": "dh010127",
+     "file": "01-01-27 DH Friday Thumbnails.pdf",
+     "repDate": "2027-01-01"
     },
     "pages": [
      {
       "id": "A1",
-      "label": "News",
-      "inches": 15,
-      "rop": 15,
+      "label": "A Section",
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A2",
-      "label": "News",
+      "label": "A Section",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -238,25 +238,25 @@
      },
      {
       "id": "A3",
-      "label": "News",
-      "inches": 24,
-      "rop": 24,
+      "label": "A Section",
+      "inches": 0,
+      "rop": 0,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A4",
-      "label": "News",
-      "inches": 60,
-      "rop": 60,
+      "label": "A Section",
+      "inches": 55.428,
+      "rop": 55.428,
       "cls": 0,
       "fill": 0,
       "type": null
      },
      {
       "id": "A5",
-      "label": "News",
+      "label": "A Section",
       "inches": 60,
       "rop": 60,
       "cls": 0,
@@ -265,7 +265,7 @@
      },
      {
       "id": "A6",
-      "label": "News",
+      "label": "A Section",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -274,7 +274,7 @@
      },
      {
       "id": "A7",
-      "label": "News",
+      "label": "A Section",
       "inches": 15,
       "rop": 15,
       "cls": 0,
@@ -283,7 +283,7 @@
      },
      {
       "id": "A8",
-      "label": "News",
+      "label": "A Section",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -292,7 +292,7 @@
      },
      {
       "id": "B1",
-      "label": "Food",
+      "label": "B Section",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -301,16 +301,7 @@
      },
      {
       "id": "B2",
-      "label": "Food",
-      "inches": 60,
-      "rop": 60,
-      "cls": 0,
-      "fill": 0,
-      "type": null
-     },
-     {
-      "id": "B3",
-      "label": "Food",
+      "label": "B Section",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -318,8 +309,17 @@
       "type": null
      },
      {
+      "id": "B3",
+      "label": "B Section",
+      "inches": 45,
+      "rop": 45,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
       "id": "B4",
-      "label": "Food",
+      "label": "B Section",
       "inches": 0,
       "rop": 0,
       "cls": 0,
@@ -328,36 +328,144 @@
      },
      {
       "id": "B5",
-      "label": "Food",
-      "inches": 78.219,
+      "label": "B Section",
+      "inches": 0,
       "rop": 0,
-      "cls": 78.219,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B6",
-      "label": "Food",
-      "inches": 6,
+      "label": "B Section",
+      "inches": 0,
       "rop": 0,
-      "cls": 6,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B7",
-      "label": "Food",
-      "inches": 24.963,
-      "rop": 24.963,
-      "cls": 24.963,
+      "label": "B Section",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
       "fill": 0,
-      "type": "cls"
+      "type": null
      },
      {
       "id": "B8",
-      "label": "Food",
+      "label": "B Section",
       "inches": 0,
       "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "C1",
+      "label": "C Section",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "C2",
+      "label": "C Section",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "C3",
+      "label": "C Section",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "C4",
+      "label": "C Section",
+      "inches": 30,
+      "rop": 30,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "C5",
+      "label": "C Section",
+      "inches": 36.8,
+      "rop": 0,
+      "cls": 0,
+      "fill": 36.8,
+      "type": null
+     },
+     {
+      "id": "C6",
+      "label": "C Section",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "D1",
+      "label": "D Section",
+      "inches": 0,
+      "rop": 0,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "D2",
+      "label": "D Section",
+      "inches": 30,
+      "rop": 30,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "D3",
+      "label": "D Section",
+      "inches": 123,
+      "rop": 123,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "D4",
+      "label": "D Section",
+      "inches": 25.906,
+      "rop": 25.906,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "D5",
+      "label": "D Section",
+      "inches": 8.5,
+      "rop": 8.5,
+      "cls": 0,
+      "fill": 0,
+      "type": null
+     },
+     {
+      "id": "D6",
+      "label": "D Section",
+      "inches": 17.594,
+      "rop": 17.594,
       "cls": 0,
       "fill": 0,
       "type": null
@@ -692,5 +800,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-31T19:12:37.541Z"
+ "updatedAt": "2026-12-31T19:13:17.458Z"
 }
