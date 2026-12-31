@@ -208,7 +208,7 @@
   "DH": {
    "id": "DH:dh010127",
    "ready": true,
-   "publishedAt": "2026-12-31T19:14:05.476Z",
+   "publishedAt": "2026-12-31T19:14:19.365Z",
    "plan": {
     "meta": {
      "product": "Durango Herald",
@@ -448,7 +448,7 @@
       "label": "D Section",
       "inches": 25.906,
       "rop": 25.906,
-      "cls": 0,
+      "cls": 25.906,
       "fill": 0,
       "type": "cls"
      },
@@ -457,7 +457,7 @@
       "label": "D Section",
       "inches": 8.5,
       "rop": 8.5,
-      "cls": 0,
+      "cls": 8.5,
       "fill": 0,
       "type": "cls"
      },
@@ -800,5 +800,5 @@
   }
  },
  "version": 1,
- "updatedAt": "2026-12-31T19:14:05.476Z"
+ "updatedAt": "2026-12-31T19:14:19.365Z"
 }
